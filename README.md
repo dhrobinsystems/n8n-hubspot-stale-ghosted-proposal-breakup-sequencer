@@ -84,6 +84,8 @@ Breakup emails sent automatically to late-stage deals can damage active negotiat
 
 ## Architecture & Node Breakdown
 
+![Workflow Overview](./assets/workflow-overview.png)
+
 ### End-to-End Execution Flow
 
 ```text
